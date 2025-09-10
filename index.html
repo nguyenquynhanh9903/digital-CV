@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/laptop.css" />
+    <link rel="stylesheet" href="./css/tablet.css" />
+    <link rel="stylesheet" href="./css/mobile.css" />
+    <link rel="stylesheet" href="./css/font.css" />
+
+    <!--Font Roboto-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Assignment03</title>
+  </head>
+  <body>
+    <header>
+      <div class="banner">
+        <img src="images/banner.jpg" alt="banner" />
+        <div class="banner-content">
+          <div class="banner-name">Nguyễn Ngọc Quỳnh Anh</div>
+          <div class="banner-title">Full Stack Developer</div>
+        </div>
+      </div>
+
+      <div class="navbar">
+        <div class="nav-item">
+          <a><i class="icon-user"></i>Thông tin</a>
+        </div>
+        <div class="nav-item">
+          <a><i class="icon-doc-text-inv"></i>Lý lịch</a>
+        </div>
+        <div class="nav-center">
+          <!-- <div class="nav-name">Nguyễn Ngọc Quỳnh Anh</div>
+        <div class="nav-title">Full Stack Developer</div> -->
+          <img
+            src="images/avatar.jpg"
+            alt="avatar"
+            width="100px"
+            height="100px"
+          />
+        </div>
+        <div class="nav-item">
+          <a><i class="icon-mail-alt"></i>Chứng chỉ</a>
+        </div>
+        <div class="nav-item">
+          <a><i class="icon-star-1"></i>Dự án</a>
+        </div>
+      </div>
+
+      <div class="section">
+        <div id="target" class="section-content">
+          <p class="section-title">Mục tiêu nghề nghiệp</p>
+          <p>
+            Là một sinh viên đã hoàn thành chương trình chứng chỉ Doanh Nghiệp
+            của FUNiX. Em mong muốn mình sẽ được làm việc với vị trí Fullstack
+            Developer, có thể vận dụng những kiến thức đã được trau dồi và không
+            ngừng học hỏi để phát triển bản thân, cũng như hoàn thành tốt nhất
+            công việc được giao.
+          </p>
+        </div>
+
+        <div id="info" class="section-content">
+          <p class="section-title">Thông tin cá nhân</p>
+          <div class="information hide">
+            <p><strong>Giới tính:</strong> Nữ</p>
+            <p><strong>Ngày sinh:</strong> 09/09/2003</p>
+            <p><strong>Điện thoại:</strong> (+84)379xxxxxx</p>
+            <p><strong>Email:</strong> anhnnqFX69631@funix.edu.vn</p>
+            <p><strong>Địa chỉ:</strong> TP Hồ Chí Minh, Việt Nam</p>
+            <p><strong>Website:</strong> https://abc.tech</p>
+            <div class="section-icon">
+              <a href="#"><i class="icon-twitter"></i></a>
+              <a href="#"><i class="icon-facebook"></i></a>
+              <a href="#"><i class="icon-gplus"></i></a>
+              <a href="#"><i class="icon-linkedin"></i></a>
+            </div>
+          </div>
+
+          <div class="form">
+            <form>
+              <input type="text" id="email" placeholder="Enter email" />
+              <p class="description">Hãy nhập email để xác thực</p>
+              <button class="btn-submit" type="button">Submit</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="cards">
+        <div class="card" id="experience">
+          <div class="card-header">
+            <p class="card-title">Kinh nghiệm</p>
+            <i class="card-icon ic-toolbox"></i>
+          </div>
+          <div class="card-content hide">
+            <ul class="list">
+              <li class="list-item">
+                <p><strong>Full Stack Developer - Công ty Y</strong></p>
+                <p class="time">
+                  05/2022 - <span class="highlight">Hiện tại</span>
+                </p>
+                <ul>
+                  <li>
+                    Xây dựng, phát triển Website dựa trên thiết kế và yêu cầu đã
+                    có.
+                  </li>
+                  <li>
+                    Phân tích và thiết kế Database, sử dụng các hệ quản trị CSDL
+                    (MySQL, SQLServer, NoSQL, …) và viết được các câu truy vấn.
+                  </li>
+                  <li>
+                    Sử dụng ngôn ngữ server-side (Python, Java, …) để xây dựng
+                    các Web Server.
+                  </li>
+                </ul>
+              </li>
+
+              <li class="list-item">
+                <p><strong>Web Designer - Công ty X</strong></p>
+                <p class="time">06/2021 - 04/2022</p>
+                <ul>
+                  <li>Thiết kế Website dự trên yêu cầu của khách hàng.</li>
+                  <li>Sử dụng các công cụ: Figma, Canva, PTS.</li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+
+          <div class="btn">
+            <button class="btn-viewmore hide">▼ View more</button>
+          </div>
+        </div>
+
+        <div class="card" id="education">
+          <div class="card-header">
+            <p class="card-title">Học vấn</p>
+            <i class="card-icon ic-pencil"></i>
+          </div>
+          <div class="card-content hide">
+            <ul class="list">
+              <li class="list-item">
+                <p><strong>FUNiX</strong></p>
+                <p class="time">06/2021 - 05/2022</p>
+                <ul>
+                  <li>Tốt nghiệp chứng chỉ doanh nghiệp nhánh Fullstack.</li>
+                  <li>GPA:9/10</li>
+                </ul>
+              </li>
+
+              <li class="list-item">
+                <p><strong>Cử nhân - ĐH FPT</strong></p>
+                <p class="time">06/2021 - 05/2022</p>
+                <ul>
+                  <li>Chuyên ngành: Kỹ thuật phần mềm.</li>
+                  <li>GPA:3.2/4</li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+
+          <div class="btn">
+            <button class="btn-viewmore hide">▼ View more</button>
+          </div>
+        </div>
+
+        <div class="card" id="activity">
+          <div class="card-header">
+            <p class="card-title">Hoạt động</p>
+            <i class="card-icon ic-toolbox"></i>
+          </div>
+          <div class="card-content hide">
+            <ul class="list">
+              <li class="list-item">
+                <p><strong>FPT Edu Hackathon 2019</strong></p>
+                <p class="time">03/2019 - 05/2019</p>
+                <ul>
+                  <li>Giải 3 bảng A</li>
+                  <li>Đề tài: Trang web về phân loại rác thải.</li>
+                </ul>
+              </li>
+
+              <li class="list-item">
+                <p><strong>Câu lạc bộ Z</strong></p>
+                <p class="time">08/2016 - 08/2017</p>
+                <ul>
+                  <li>Trưởng ban chuyên môn</li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+
+          <div class="btn">
+            <button class="btn-viewmore hide">▼ View more</button>
+          </div>
+        </div>
+
+        <div class="card" id="hobby">
+          <div class="card-header">
+            <p class="card-title">Sở thích</p>
+            <i class="card-icon ic-telescope"></i>
+          </div>
+          <div class="card-content hide">
+            <div>
+              <div class="icon">
+                <div>
+                  <i class="ic-megaphone"></i>
+                </div>
+                <p>Âm nhạc</p>
+              </div>
+              <div class="icon">
+                <div>
+                  <i class="ic-hotairballoon"></i>
+                </div>
+                <p>Du lịch</p>
+              </div>
+              <div class="icon">
+                <div>
+                  <i class="ic-strategy"></i>
+                </div>
+                <p>Chơi game</p>
+              </div>
+              <div class="icon">
+                <div>
+                  <i class="ic-basket"></i>
+                </div>
+                <p>Nấu ăn</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="btn">
+            <button class="btn-viewmore hide">▼ View more</button>
+          </div>
+        </div>
+
+        <div class="card" id="language">
+          <div class="card-header">
+            <p class="card-title">Ngôn ngữ</p>
+            <i class="card-icon ic-mic"></i>
+          </div>
+          <div class="card-content hide">
+            <p><strong>Tiếng Anh - IELTS 7.0</strong></p>
+            <div class="level">
+              <span class="filled"></span>
+              <span class="filled"></span>
+              <span></span>
+            </div>
+            <p><strong>Tiếng Nhật - JLPT N4</strong></p>
+            <div class="level">
+              <span class="filled"></span>
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+
+          <div class="btn">
+            <button class="btn-viewmore hide">▼ View more</button>
+          </div>
+        </div>
+
+        <div class="card" id="skill">
+          <div class="card-header">
+            <p class="card-title">Kỹ năng</p>
+            <i class="card-icon ic-tools-2"></i>
+          </div>
+          <div class="card-content hide">
+            <p><strong>HTML/CSS: Fundamental</strong></p>
+            <div class="level">
+              <span class="filled"></span>
+              <span></span>
+              <span></span>
+            </div>
+            <p><strong>Javascript: Intermediate</strong></p>
+            <div class="level">
+              <span class="filled"></span>
+              <span class="filled"></span>
+              <span></span>
+            </div>
+            <p><strong>NodeJS: Intermediate</strong></p>
+            <div class="level">
+              <span class="filled"></span>
+              <span class="filled"></span>
+              <span></span>
+            </div>
+            <p><strong>Bootstrap 5: Fundamental</strong></p>
+            <div class="level">
+              <span class="filled"></span>
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+
+          <div class="btn">
+            <button class="btn-viewmore hide">▼ View more</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="certificates">
+        <p class="certificate-title">Chứng chỉ - Giải thưởng</p>
+
+        <div class="certificates-list">
+          <div class="certificate">
+            <div>
+              <div class="cert-image">
+                <img src="images/Cert_WEB.png" alt="Cert_WEB" />
+              </div>
+              <div class="cert-content">
+                <p>Chứng chỉ lập trình Web - FUNiX</p>
+                <ul>
+                  <li>Chứng chỉ thuộc chương trình CCDN</li>
+                  <li>GPA: 8.6</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="certificate">
+            <div>
+              <div class="cert-image">
+                <img src="images/Cert_PRF.png" alt="Cert_WEB" />
+              </div>
+              <div class="cert-content">
+                <p>Chứng chỉ lập trình Javascript - FUNiX</p>
+                <ul>
+                  <li>Chứng chỉ thuộc chương trình CCDN</li>
+                  <li>GPA: 8.9</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="certificate">
+            <div>
+              <div class="cert-image">
+                <img src="images/Cert_DBI.png" alt="Cert_DBI" />
+              </div>
+              <div class="cert-content">
+                <p>Chứng chỉ thiết kế database - FUNiX</p>
+                <ul>
+                  <li>Chứng chỉ thuộc chương trình CCDN</li>
+                  <li>GPA: 8.0</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="projects" id="project">
+        <p>Dự án</p>
+
+        <div class="project-items">
+          <div class="item">
+            <div class="item-image">
+              <img src="images/project_1.png" alt="project_1" />
+            </div>
+
+            <div class="item-content">
+              <a href="./digital-cv.html" class="title">CV cá nhân</a>
+              <div class="timeline">
+                <div><p class="highlight">2021</p></div>
+
+                <p><i class="icon-user-1"></i>FUNiX</p>
+                <p><i class="icon-lamp"></i>Developer</p>
+              </div>
+              <table class="details">
+                <tr>
+                  <td>Mô tả</td>
+                  <td>
+                    Trang web CV cá nhân online. Gồm các thông tin cá nhân cũng
+                    như kỹ năng nghề nghiệp.
+                  </td>
+                </tr>
+                <tr>
+                  <td>Nhiệm vụ</td>
+                  <td>
+                    - Phát triển code - Review code - Tối ưu code - Xử lý lỗi
+                  </td>
+                </tr>
+                <tr>
+                  <td>Công nghệ</td>
+                  <td>- HTML, CSS</td>
+                </tr>
+              </table>
+            </div>
+          </div>
+
+          <div class="item">
+            <div class="item-image">
+              <img src="images/project_2.png" alt="project_2" />
+            </div>
+
+            <div class="item-content">
+              <a href="./digital-cv.html" class="title"
+                >Trang web quản lý thú cưng</a
+              >
+              <div class="timeline">
+                <div><p class="highlight">2021</p></div>
+                <p><i class="icon-user-1"></i>FUNiX</p>
+                <p><i class="icon-lamp"></i>Developer</p>
+              </div>
+              <table class="details">
+                <tr>
+                  <td>Mô tả</td>
+                  <td>
+                    Ứng dụng giúp quản lý các thông tin của thú cưng như: Cân
+                    nặng, giống, tình trạng tiêm chủng,... Bao gồm các chức năng
+                    thêm/ sửa/ xóa.
+                  </td>
+                </tr>
+                <tr>
+                  <td>Nhiệm vụ</td>
+                  <td>
+                    - Phát triển code - Review code - Tối ưu code - Xử lý lỗi
+                  </td>
+                </tr>
+                <tr>
+                  <td>Công nghệ</td>
+                  <td>- HTML, CSS, Javascript</td>
+                </tr>
+              </table>
+            </div>
+          </div>
+
+          <div class="item">
+            <div class="item-image">
+              <img src="images/project_3.png" alt="project_3" />
+            </div>
+
+            <div class="item-content">
+              <a href="./digital-cv.html" class="title"
+                >Trang web xem tin tức</a
+              >
+              <div class="timeline">
+                <div><p class="highlight">2021</p></div>
+                <p><i class="icon-user-1"></i>FUNiX</p>
+                <p><i class="icon-lamp"></i>Developer</p>
+              </div>
+              <table class="details">
+                <tr>
+                  <td>Mô tả</td>
+                  <td>
+                    Trang web xem tin tức từ nhiều nguồn khác nhau, người dùng
+                    có thể tìm kiếm các tin tức dựa theo các từ khóa.
+                  </td>
+                </tr>
+                <tr>
+                  <td>Nhiệm vụ</td>
+                  <td>
+                    - Phát triển code - Review code - Tối ưu code - Xử lý lỗi
+                  </td>
+                </tr>
+                <tr>
+                  <td>Công nghệ</td>
+                  <td>- HTML, CSS, Javascript</td>
+                </tr>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <a href="#"><i class="icon-facebook-circled"></i><span>Facebook</span></a>
+      <a href="#"><i class="icon-linkedin-circled"></i><span>Linkedin</span></a>
+      <a href="#"><i class="icon-github-circled"></i><span>Github</span></a>
+    </footer>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>

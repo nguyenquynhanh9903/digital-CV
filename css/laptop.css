@@ -1,0 +1,609 @@
+:root {
+  --border-color: #e9e9e9;
+}
+
+body {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif !important;
+  font-weight: 400;
+}
+
+.banner {
+  position: relative;
+  text-align: center;
+  width: 100%;
+  height: 600px; /* cố định chiều cao banner */
+  overflow: hidden; /*ẩn đi phần thừa của ảnh*/
+}
+
+.banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /*Giữ tỉ lệ ảnh và cắt đi phần thừa*/
+}
+
+.banner-content {
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translate(
+    -50%,
+    -50%
+  ); /*Dịch phần tử theo trục X, Y trong phần tử cha*/
+  color: white;
+}
+
+.banner-name {
+  font-size: 36px;
+}
+
+.banner-title {
+  font-size: 18px;
+}
+
+/*---------------------------------------NAVBAR------------------------------------*/
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  margin: 0px 150px;
+  padding: 0 15px;
+  position: relative;
+  font-size: 14px;
+}
+
+.nav-item,
+.nav-center {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  border-left: 1.5px solid var(--border-color);
+  height: auto;
+}
+
+.nav-item {
+  flex: 1;
+  padding: 20px 10px 20px 5px;
+}
+
+.nav-item a {
+  text-transform: uppercase;
+}
+
+.nav-item i {
+  margin: 0px 5px;
+  color: #20aecb;
+}
+
+.nav-item:last-child {
+  border-right: 1.5px solid var(--border-color);
+}
+
+.nav-center {
+  flex: 1;
+  padding: 11px 20px;
+}
+
+.nav-center img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10; /*avatar nổi lên hơn so với các thành phần khác*/
+  border: 7px solid white;
+  border-radius: 50%;
+}
+
+.nav-name {
+  font-size: 22px;
+}
+
+.nav-title {
+  font-size: 13px;
+  color: rgb(205, 204, 204);
+}
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  /* padding: 0 70px; */
+  box-sizing: border-box;
+}
+
+/*-----------------------------------------SECTION----------------------------------*/
+
+.section {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.section-content {
+  font-size: 13px;
+  text-align: justify;
+}
+
+#target .section-title,
+#info .section-title {
+  margin: 30px 0px;
+  font-size: 24px;
+  color: black;
+}
+
+#target p:last-child {
+  line-height: 1.5;
+}
+
+.section-content p {
+  color: #747171;
+}
+
+.section-content p strong {
+  color: #282727;
+}
+
+#target {
+  background-color: #e4e4e4;
+  padding: 20px 30px 30px 40px;
+}
+
+#info {
+  background-color: #d5d1d1;
+  padding: 20px 40px 30px 30px;
+}
+
+.section-icon {
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
+
+.section-icon a i {
+  color: #048bbc;
+  margin: 5px;
+}
+
+.form input {
+  padding: 6px;
+  display: block;
+  width: 100%;
+  border: 1px solid #a4a3a3;
+  border-radius: 8px;
+}
+
+.form input:hover,
+.form input:focus {
+  outline: none;
+  border-color: #2fbff4;
+  box-shadow: 0 0 6px #66d2f9;
+}
+
+.form .btn-submit {
+  border-radius: 6px;
+  padding: 10px 15px;
+  border: none;
+  background-color: #048bbc;
+  color: white;
+}
+
+.form .btn-submit:hover {
+  background-color: #025471;
+}
+
+.form .btn-submit:active {
+  background-color: #048bbc;
+  border: 1.5px solid #303030; /*Đường border ngoài cùng*/
+  box-shadow: inset 0 0 0 1.5px white; /*lớp đường viền màu trắng ở giữa*/
+  outline: 2px solid #303030; /*Đường border trong cùng*/
+  outline-offset: -5px; /*Đẩy đường outline vào 5px*/
+}
+
+.hide {
+  display: none;
+}
+
+/*-----------------------------------------CARDS-------------------------------------*/
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin: 40px 0;
+}
+
+.card {
+  border: 1px solid var(--border-color);
+  height: 100%;
+}
+
+.btn {
+  margin: 10px;
+  padding: 10px;
+  position: relative;
+}
+
+.btn-viewmore {
+  position: absolute;
+  bottom: 0.5em;
+  left: 2.5em;
+  border-radius: 15px;
+  background-color: rgb(249, 249, 162);
+  border: none;
+  padding: 10px 18px;
+  text-transform: uppercase;
+  font-size: 11px;
+}
+
+.card-header {
+  display: flex;
+}
+
+.card-title {
+  flex: 2;
+  width: 75%;
+  margin: 0px;
+  padding: 30px;
+  /* background-color: yellow; */
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-size: 24px;
+  color: #303030;
+}
+
+.card-icon {
+  flex: 1;
+  width: 25%;
+  /* background-color: aqua; */
+  padding: 30px 20px;
+  text-align: center;
+  font-size: 30px;
+  color: #aeabab;
+}
+
+.card-content {
+  /* background-color: goldenrod; */
+  color: #747171;
+  padding: 0px 15px 20px 15px;
+  font-size: 13px;
+}
+
+/*Design lại item list cho "Kinh nghiệm" "Học vấn" "Hoạt động"*/
+.card-content ul {
+  list-style: none;
+}
+
+.list-item p strong {
+  color: #282727;
+}
+
+li.list-item {
+  position: relative;
+}
+
+li.list-item::before {
+  position: absolute;
+  content: "";
+  width: 10px;
+  height: 10px;
+  background-color: #048bbc;
+  border: 3px solid white;
+  border-radius: 50%;
+  left: -1.6em;
+  top: 0.1em;
+}
+
+.list-item ul {
+  padding-left: 10px;
+  padding-right: 30px;
+}
+
+.list-item ul li {
+  position: relative;
+  padding-right: 10px;
+  text-align: justify;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.list-item ul li::before {
+  content: "- ";
+  position: absolute;
+  left: -1em;
+}
+
+.time {
+  font-style: italic;
+  font-size: 14px;
+}
+
+.highlight {
+  background-color: #0964d3;
+  color: white;
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-style: italic;
+}
+
+#language .card-content,
+#skill .card-content {
+  color: #4f4f4f;
+}
+
+/*----Layout cho icon phần "Sở thích"----*/
+#hobby .card-content > div {
+  display: flex;
+  gap: 10px;
+  padding: 0px 20px;
+  margin: 10px 0;
+  text-align: center;
+}
+
+#hobby .icon > div {
+  justify-self: center;
+}
+
+.icon {
+  flex: 1;
+  display: block;
+  align-items: center;
+  flex-direction: column;
+}
+
+/*Vòng tròn xung quanh icon*/
+.icon div {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid #2fbff4;
+  color: #2fbff4;
+  position: relative;
+}
+
+.icon div i {
+  font-size: 20px;
+  position: absolute;
+}
+
+.ic-megaphone,
+.ic-basket {
+  left: 0.38em;
+  top: 0.57em;
+}
+
+.ic-hotairballoon {
+  left: 0.56em;
+  top: 0.6em;
+}
+
+.ic-strategy {
+  left: 0.59em;
+  top: 0.55em;
+}
+
+.icon p {
+  font-size: 12px;
+}
+
+/*---Thang điểm cho Skills và Languages---*/
+
+/* .level {
+  display: flex;
+  gap: 15px;
+  padding-right: 80px;
+}
+
+.level span {
+  flex: 1;
+  border: 1.6px solid #e8e5e5;
+  background-color: #e8e5e5;
+} */
+
+.level span {
+  background-color: #e8e5e5;
+  display: inline-block;
+  height: 2px;
+  margin-right: 10px;
+  width: 50px;
+  margin-bottom: 10px;
+}
+
+.level span.filled {
+  background-color: #2fbff4;
+}
+
+#skill .card-content,
+#language .card-content {
+  padding-left: 40px;
+}
+
+/*------------------------------------CERTIFICATE----------------------------------*/
+.certificates {
+  background-color: #ececec;
+  /* padding: 30px 250px; */
+  margin: 40px 0;
+  padding: 40px;
+}
+
+.certificates .certificate-title {
+  margin: 0;
+  padding-top: 10px;
+  padding-bottom: 50px;
+  font-size: 25px;
+}
+
+.certificates-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  font-size: 13px;
+}
+
+.certificate {
+  border-bottom: 2px solid #d6c08d;
+  padding: 50px 0;
+}
+
+.certificate > div {
+  display: flex;
+}
+
+.certificate:first-child,
+.certificate:nth-child(2) {
+  padding-top: 0;
+}
+
+.certificate:nth-child(2) .cert-image {
+  border-left: 1.5px solid #d6c08d;
+}
+
+.certificate:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.cert-image img {
+  width: 200px;
+  height: 120px;
+  margin-right: 15px;
+}
+
+.certificate:nth-child(2) .cert-image img {
+  margin-left: 10px;
+}
+
+.cert-content p {
+  text-transform: uppercase;
+  margin-bottom: 0;
+}
+
+.cert-content ul {
+  list-style: "- ";
+  padding-left: 10px;
+  margin-top: 0;
+}
+
+.cert-content li {
+  padding-left: 10px;
+  padding: 10px 10px 0;
+  color: #747272;
+}
+
+/*----------------------------------PROJECT-----------------------*/
+.projects {
+  margin: 60px 0;
+  font-size: 13px;
+}
+
+.projects > p {
+  font-size: 24px;
+}
+
+.project-items {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+/*Biến mỗi card trong grid thành flexbox column để căn chỉnh 
+chiều cao đảm bảo chiều cao của các grid bằng nhau và nội dung được linh hoạt*/
+#project .item {
+  display: flex;
+  flex-direction: column;
+}
+
+/*Sắp xếp nội dung bên trong làm cho border-bottom của các grid bằng nhau, không so le*/
+#project .item-content {
+  border: 2px solid var(--border-color);
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+#project .item-image img {
+  width: 100%;
+  display: block;
+}
+
+#project .title {
+  border-bottom: 2px solid var(--border-color);
+  padding: 15px 10px;
+  text-transform: uppercase;
+  font-weight: bold;
+  font-size: 14px;
+  color: #494848;
+  text-decoration: none;
+}
+
+#project .timeline {
+  display: flex;
+  gap: 20px;
+  border-bottom: 2px solid var(--border-color);
+  padding-left: 25px;
+  color: #747171;
+}
+
+#project .timeline p.highlight {
+  font-style: normal;
+  border-radius: 20px;
+  padding: 8px 20px;
+  background-color: #048bbc;
+}
+
+#project .timeline p {
+  padding: 8px 0;
+}
+
+#project table {
+  border-collapse: collapse; /*Gộp border*/
+}
+
+#project table tr td {
+  border-bottom: 2px solid var(--border-color);
+
+  padding: 10px;
+  vertical-align: top; /*Đẩy nội dung lên trên*/
+  color: #747171;
+}
+
+#project table tr td:first-child {
+  width: 80px;
+  text-align: left;
+}
+
+#project table tr td:last-child {
+  border-right: none;
+  padding-right: 5px;
+}
+
+#project table tr:last-child td {
+  border-bottom: none;
+}
+
+/*--------------------------------FOOTER-----------------------------*/
+footer {
+  display: flex;
+  width: 100%;
+  padding: 20px 0;
+  justify-content: center;
+  text-align: center;
+  box-sizing: border-box;
+  background-color: #eeeeee;
+}
+
+footer a {
+  display: flex;
+  padding: 30px;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  color: #a5a5a5;
+  font-size: 100%;
+}
+
+footer a i {
+  color: #24a6d5;
+  font-size: 3vw; /*Dùng đơn vị view width để chỉnh icon responsive theo kích thước màn hình*/
+  /* position: relative;
+  top: 7px;
+  right: 5px; */
+}
